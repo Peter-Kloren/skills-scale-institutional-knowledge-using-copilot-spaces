@@ -1,6 +1,6 @@
 # OctoAcme — Execution & Tracking
 
-## Purpose
+## Purpose??
 Guidance for managing day-to-day execution and tracking progress toward project milestones.
 
 ## Team Rhythm
